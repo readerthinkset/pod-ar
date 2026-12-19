@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY ARABIC",
+ "language": "Arabic",
+ "native_label": "ARABIC",
+ "level": "A2",
+ "speaking": "yatahaddath",
+ "listening": "yastami'",
+ "host1": "OMAR",
+ "host2": "LAYLA",
+ "site": "velocityarabic.com",
+ "accent": [
+  110,
+  231,
+  183
+ ],
+ "accent2": [
+  16,
+  150,
+  110
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": "translit",
+ "script_font": "NotoSansArabic-Bold.ttf",
+ "shape": true,
+ "rtl": true,
+ "spaced": true,
+ "lang_tag": "ar"
+}
